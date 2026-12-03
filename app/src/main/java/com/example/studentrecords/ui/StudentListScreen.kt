@@ -80,7 +80,6 @@ fun StudentListScreen(viewModel: StudentViewModel, onAddClick: () -> Unit, onStu
             onDismiss = { studentToDelete = null }
         )
     }
-
     package com.example.studentrecords.ui
 
 import androidx.compose.material3.Text

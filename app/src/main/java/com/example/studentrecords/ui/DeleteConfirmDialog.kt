@@ -1,5 +1,11 @@
 package com.example.studentrecords.ui
 
+import androidx.compose.runtime.Composable
+
+@Composable
+fun DeleteConfirmDialog(studentName: String, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    // TODO: Member 5 - AlertDialog
+}
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color

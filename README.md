@@ -16,5 +16,5 @@ An Android CRUD app made with Kotlin, Jetpack Compose and Room.
 4. Click Run and choose an emulator or phone.
 
 Team motto: Hakuna Matata
-
+Team motto: I love ITEW4 programming
 Team motto: Code Together, Ship Together :D

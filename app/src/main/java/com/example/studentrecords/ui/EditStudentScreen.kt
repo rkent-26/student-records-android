@@ -1,5 +1,6 @@
 package com.example.studentrecords.ui
 
+
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.*
@@ -99,4 +100,13 @@ fun EditStudentScreen(viewModel: StudentViewModel, studentId: Int, onDone: () ->
             onDismiss = { showDialog = false }
         )
     }
+
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import com.example.studentrecords.StudentViewModel
+
+@Composable
+fun EditStudentScreen(viewModel: StudentViewModel, studentId: Int, onDone: () -> Unit) {
+    Text("TODO: Member 4 - edit student $studentId")
+
 }

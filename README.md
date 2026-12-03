@@ -15,5 +15,6 @@ An Android CRUD app made with Kotlin, Jetpack Compose and Room.
 3. Wait for Gradle sync to finish.
 4. Click Run and choose an emulator or phone.
 
+Team motto: Hakuna Matata
 Team motto: I love ITEW4 programming
 Team motto: Code Together, Ship Together :D
